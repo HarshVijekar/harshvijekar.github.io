@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-
+ 
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
@@ -29,10 +29,10 @@
   }
   a{color:var(--accent); text-decoration:none;}
   a:focus-visible, button:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:2px;}
-
+ 
   .wrap{max-width:1440px; width:100%; margin:0 auto; padding:0 clamp(20px, 5vw, 72px);}
   .rule{border:none; border-top:1px solid var(--line); margin:0;}
-
+ 
   /* sidebar nav */
   :root{--side-w:230px;}
   .sidebar{
@@ -68,7 +68,7 @@
   }
   .menu-btn:hover{border-color:var(--accent);}
   .scrim{display:none; position:fixed; inset:0; z-index:25; background:rgba(0,0,0,0.6);}
-
+ 
   /* hero */
   .hero{
     padding:80px 0 52px; display:flex; align-items:center; gap:26px; flex-wrap:wrap;
@@ -104,23 +104,23 @@
     display:inline-block;
   }
   .btn-resume:hover{background:var(--accent); color:#000; box-shadow:0 0 26px var(--accent-glow);}
-
+ 
   section{padding:52px 0;}
-
+ 
   .sec-title{display:flex; align-items:baseline; gap:14px; margin:0 0 28px;}
-  .sec-title .idx{color:var(--accent); font-size:13px;}
+  .sec-title .idx{color:var(--accent);}
   .sec-title h2{margin:0; font-size:18px; font-weight:700; color:var(--ink); letter-spacing:0.03em;}
   .sec-title .bar{flex:1; height:1px; background:var(--line); position:relative; overflow:hidden;}
   .sec-title .bar::after{
     content:''; position:absolute; inset:0; background:var(--accent);
     transform:scaleX(1);
   }
-
+ 
   /* about */
   #about .about{width:100%; max-width:none;}
   #about .about p{margin:0 0 12px; color:var(--ink-dim); font-size:14px; max-width:none; width:100%;}
   .about p:last-child{margin-bottom:0;}
-
+ 
   /* skills */
   .skills-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); border:1px solid var(--line); border-radius:4px; overflow:hidden;}
   .skills-grid div{padding:18px 20px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--bg-2); transition:background 0.3s var(--ease);}
@@ -131,7 +131,7 @@
   .skills-grid ul{margin:0; padding-left:16px; font-size:14px; font-weight:400; color:var(--ink); line-height:1.7;}
   .skills-grid ul li{margin-bottom:2px;}
   .skills-grid ul li::marker{color:var(--accent);}
-
+ 
   /* work experience */
   .role{
     display:grid; grid-template-columns:1fr; gap:4px; padding:22px 16px;
@@ -149,7 +149,7 @@
   .role ul li{margin-bottom:6px;}
   .role ul li:last-child{margin-bottom:0;}
   .role ul li::marker{color:var(--accent);}
-
+ 
   /* projects */
   .empty{
     border:1px dashed var(--line); border-radius:4px; padding:36px 24px; text-align:center;
@@ -173,7 +173,7 @@
   .project-gallery figcaption{min-height:58px; padding:9px 12px; border-top:1px solid var(--line); background:#111; color:#b8b8b8; font-size:11.5px; line-height:1.45;}
   .tags{display:flex; flex-wrap:wrap; gap:8px;}
   .tag{font-size:11px; color:var(--accent); border:1px solid var(--line); border-radius:3px; padding:3px 8px;}
-
+ 
   /* education */
   .edu-row{padding:16px 0; border-bottom:1px solid var(--line);}
   .edu-row:last-child{border-bottom:none;}
@@ -182,7 +182,7 @@
   .edu-row .dates{font-size:11.5px; color:var(--ink-dim); white-space:nowrap;}
   .edu-row .result{margin:2px 0 0; font-size:12.5px; color:var(--accent); display:block;}
   .edu-row p{margin:8px 0 0; color:var(--ink-dim); font-size:13.5px; width:100%;}
-
+ 
   footer{padding:52px 0 80px;}
   .contact-links{display:flex; gap:0; flex-direction:column; margin-top:4px; font-size:13.5px; max-width:360px;}
   .contact-links .item{display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); transition:padding-left 0.3s var(--ease);}
@@ -193,7 +193,7 @@
   .contact-links a{transition:color 0.3s var(--ease);}
   .contact-links a:hover{color:var(--accent);}
   .fine{margin-top:56px; color:var(--ink-dim); font-size:11.5px;}
-
+ 
   /* back to top */
   #top-btn{
     position:fixed; right:22px; bottom:22px; width:42px; height:42px;
@@ -204,7 +204,7 @@
   }
   #top-btn.show{opacity:1; pointer-events:auto;}
   #top-btn:hover{border-color:var(--accent); box-shadow:0 0 20px var(--accent-glow);}
-
+ 
   @media (prefers-reduced-motion: reduce){
     section, .sec-title .bar::after, #top-btn, .hero h1 .cursor, .sidebar{transition:none; opacity:1; transform:none; animation:none;}
   }
@@ -233,7 +233,7 @@
   html { scroll-behavior: auto; }
   .hero h1 .cursor { display: none; }
   .project-card:hover { transform: none; }
-
+ 
   /* Project descriptions and illustrations sit side by side. */
   .project-content {
     display: grid;
@@ -269,8 +269,8 @@
       max-height: 220px;
     }
   }
-
-
+ 
+ 
   /* Typography refresh: clearer hierarchy, stronger contrast and more comfortable reading. */
   :root {
     --ink-dim: #c0c0c0;
@@ -306,11 +306,11 @@
   .hero .kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; }
   .hero .subtitle { font-family: var(--font-display); font-size: 19px; line-height: 1.45; color: #e0e0e0; font-weight: 500; }
   .hero .location { font-size: 12px; letter-spacing: 0.035em; }
-  .sec-title { gap: 16px; margin-bottom: 30px; }
-  .sec-title .idx { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; }
-  .sec-title h2 {
+  .sec-title { --sec-title-size: clamp(20px, 2vw, 23px); gap: 16px; margin-bottom: 30px; }
+  /* The [NN] number and the heading text share one size, weight and tracking. */
+  .sec-title .idx, .sec-title h2 {
     font-family: var(--font-display);
-    font-size: clamp(20px, 2vw, 23px);
+    font-size: var(--sec-title-size);
     line-height: 1.25;
     letter-spacing: 0.055em;
     font-weight: 750;
@@ -321,7 +321,7 @@
     font-size: 16.5px;
     line-height: 1.85;
     letter-spacing: 0.002em;
-    max-width: 95ch;
+    max-width: none;
     margin-bottom: 16px;
   }
   .skills-grid div { padding: 21px 22px; }
@@ -364,6 +364,19 @@
     max-width: 90ch;
   }
   .role ul li, .project-card ul li { margin-bottom: 9px; padding-left: 2px; }
+ 
+  /* Team image in the empty right-hand space of a work entry. */
+  .role.has-media { grid-template-columns: minmax(0, 1fr) clamp(220px, 30%, 360px); column-gap: 32px; }
+  .role.has-media > .row, .role.has-media > .title, .role.has-media > ul { grid-column: 1; }
+  .role-media { grid-column: 2; grid-row: 1 / span 3; align-self: start; margin: 0; }
+  .role-media img {
+    display: block; width: 100%; height: auto; max-height: 300px; object-fit: contain;
+    background: var(--bg-2); border: 1px solid var(--line); border-radius: 4px;
+  }
+  @media (max-width: 760px) {
+    .role.has-media { grid-template-columns: minmax(0, 1fr); }
+    .role-media { grid-column: 1; grid-row: auto; max-width: 420px; margin-top: 8px; }
+  }
   .project-card { padding: 24px; }
   .project-card .meta {
     font-size: 12.5px;
@@ -401,12 +414,12 @@
     #about .about p { font-size: 16px; line-height: 1.8; }
     .role h3, .project-card h3, .edu-row h3 { font-size: 18px; }
     .role ul, .project-card ul, .skills-grid ul { font-size: 15px; }
-    .sec-title h2 { font-size: 19px; }
+    .sec-title { --sec-title-size: 19px; }
     .project-card { padding: 19px; }
   }
-
-
-
+ 
+ 
+ 
   /* Final typography pass: remove monospace styling throughout the portfolio. */
   :root {
     --mono: var(--font-body);
@@ -439,7 +452,7 @@
 <a href="#skills"><span class="n">02</span>Skills</a>
 <a href="#work"><span class="n">03</span>Work</a>
 <a href="#projects"><span class="n">04</span>Projects</a>
-
+ 
 <a href="#education"><span class="n">06</span>Education</a>
 <a href="#contact"><span class="n">07</span>Contact</a>
 </nav>
@@ -457,7 +470,7 @@
 </section>
 <hr class="rule"/>
 <section id="about">
-<div class="sec-title"><span class="idx"><h2>[01]<h2></span><h2>ABOUT ME</h2><span class="bar"></span></div>
+<div class="sec-title"><span class="idx">[01]</span><h2>ABOUT ME</h2><span class="bar"></span></div>
 <div class="about">
 <p>Hello, I'm Harsh, a mechanical engineer who never quite grew out of asking "how does that actually work?" That curiosity pulled me into engineering, and it still steers me towards anything built to perform. I recently graduated from Oxford Brookes University with a Distinction in MSc Automotive Engineering.</p>
 <p>I joined DJS Racing on the first day of my engineering degree, and Formula Student has been my real classroom ever since: five years of taking parts from rough concept sketches to the race track. As Powertrain Head and Electrical Systems Officer, I led the powertrain, the integration of the car's electrical and mechanical systems, and the safety of its electrical systems across two vehicles and multiple podium finishes. I then carried on with the same subsystems at Oxford Brookes Racing, this time focused on composites. Weight became a bit of an obsession along the way: a carbon fibre impact attenuator 35% lighter than a standard one, and a Kevlar battery enclosure with 20% less mass.</p>
@@ -507,7 +520,7 @@
 <hr class="rule"/>
 <section id="work">
 <div class="sec-title"><span class="idx">[03]</span><h2>WORK EXPERIENCE</h2><span class="bar"></span></div>
-<div class="role">
+<div class="role has-media">
 <div class="row">
 <h3>Oxford Brookes Racing</h3>
 <span class="dates">Sep 2024 — Sep 2025</span>
@@ -517,6 +530,7 @@
 <li>Designed an integrated motor and gearbox casing assembly in Siemens NX for air-cooled hub motors, considering interface fit and assembly constraints, achieving a 0.7 kg mass saving over the previous year.</li>
 <li>Engineered a lightweight Kevlar composite battery pack enclosure, iterating ply size and shuffle layup through HyperMesh OptiStruct optimisation against structural load requirements, achieving a 20% mass reduction.</li>
 </ul>
+<div class="role-media"><img src="assets/images/obr.png" alt="Oxford Brookes Racing" loading="lazy" decoding="async"></div>
 </div>
 <div class="role">
 <div class="row">
@@ -529,7 +543,7 @@
 <li>Diagnosed software issues and calibrated ADAS sensors to manufacturer specifications, applying structured quality procedures and data-driven checks to ensure consistent, compliant system performance.</li>
 </ul>
 </div>
-<div class="role">
+<div class="role has-media">
 <div class="row">
 <h3>DJS Racing</h3>
 <span class="dates">Dec 2020 — Jun 2024</span>
@@ -543,6 +557,7 @@
 <li>Designed tooling, jigs, and fixtures for the manufacturing of composite and structural parts, along with test rigs for validating final components against design specifications.</li>
 <li>Oversaw health, safety, and risk management, including FMEA, for the testing and operation of vehicle electrical systems, in the role of Electrical Systems Officer.</li>
 </ul>
+<div class="role-media"><img src="assets/images/djsr.jpg" alt="DJS Racing" loading="lazy" decoding="async"></div>
 </div>
 </section>
 <hr class="rule"/>
@@ -725,7 +740,7 @@
 </div>
 </section>
 <hr class="rule"/>
-
+ 
 <hr class="rule"/>
 <section id="education">
 <div class="sec-title"><span class="idx">[06]</span><h2>EDUCATION</h2><span class="bar"></span></div>
@@ -773,7 +788,7 @@
     topBtn.addEventListener('click', function(){
       window.scrollTo({top:0, behavior:'auto'});
     });
-
+ 
     // sidebar: highlight the section in view
     var links = Array.prototype.slice.call(document.querySelectorAll('.sidebar nav a'));
     var map = {};
@@ -797,7 +812,7 @@
     window.addEventListener('scroll', spy, {passive:true});
     window.addEventListener('resize', spy);
     spy();
-
+ 
     // mobile drawer
     var body = document.body, btn = document.getElementById('menu-btn'), scrim = document.getElementById('scrim');
     function setOpen(open){
@@ -812,3 +827,4 @@
 </script>
 </body>
 </html>
+ 
